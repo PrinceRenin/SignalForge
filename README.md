@@ -40,7 +40,7 @@ and the keys are encrypted with Windows' own protection (DPAPI).
 At first start, the app asks for three things:
 
 1. **An S3 access key and secret key.** They give the app read access to the SignalForge
-   article library. The installer contains no keys: **ask the project owner for yours**.
+   article library. **Ask the project owner for yours.**
    Keep it to yourself; it is tied to you.
 2. **A chat API**: the address (URL) and API key of an OpenAI-compatible service. The
    chat models in the app use names such as `openai/…` or `google/…`, so the service
@@ -76,9 +76,6 @@ You can change any of these settings later on the **Settings** page.
 
 Download the newer installer and run it. It upgrades the app in place; your chats,
 settings and article library are kept. Close the app first (the installer will ask).
-
-**Upgrading from 1.0.x:** those versions had an S3 key built in, and 1.1.0 does not. After
-upgrading, open **Settings**, enter the S3 key you were given, and save.
 
 ## Where your data is
 
@@ -130,7 +127,6 @@ SignalForge is a set of components that each own one step of a data lakehouse:
 | **Core** | Unifies the raw tables into one de-duplicated table per entity (the silver layer) |
 | **Insight** | Enriches articles with AI (classification, extraction, intelligence), aggregates prices and publishes article vectors (the gold layer) |
 | **Discover** | The app for chatting with and exploring the library; available here as a Windows installer |
-| **Control** | Runs and monitors the pipelines |
 | **Sentinel** | Watches data quality across the raw, silver and gold layers |
 
 Discover only **reads** the library; it never changes it.
