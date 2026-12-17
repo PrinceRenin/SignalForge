@@ -47,8 +47,6 @@ service instead, click **Use a different service** on the setup screen and enter
 address; it must offer the app's chat models (names such as `openai/…` or `google/…`)
 and `text-embedding-3-small`.
 
-You do **not** need an account or key for the articles or the market prices.
-
 ## Install
 
 1. Download the installer from the [latest release](https://github.com/PrinceRenin/SignalForge/releases/latest).
@@ -62,8 +60,8 @@ You do **not** need an account or key for the articles or the market prices.
 2. Enter your **chat API key** and **embedding API key**.
 3. Click **Save and start**.
 
-That is all. There is nothing to download first: the app searches the article library
-online, new articles are added every day, and the price charts update by themselves.
+You can now ask questions about the news. New articles are added every day, and the
+gold and crypto price charts update automatically.
 
 You can change any of these settings later on the **Settings** page.
 
@@ -71,9 +69,6 @@ You can change any of these settings later on the **Settings** page.
 
 Download the newer installer and run it. It upgrades the app in place; your chats and
 settings are kept. Close the app first (the installer will ask).
-
-Coming from 1.1 or older: the app no longer keeps a copy of the articles on your computer,
-so you can delete `%LOCALAPPDATA%\SignalForgeDiscover\qdrant` to free the space.
 
 ## Where your data is
 
