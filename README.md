@@ -37,13 +37,15 @@ and the keys are encrypted with Windows' own protection (DPAPI).
 
 ## Before you install: what you need
 
-At first start, the app asks for two things:
+At first start, the app asks for two API keys from [aicredits.in](https://aicredits.in):
 
-1. **A chat API**: the address (URL) and API key of an OpenAI-compatible service. The
-   chat models in the app use names such as `openai/…` or `google/…`, so the service
-   must offer models under those names (an AI gateway, for example).
-2. **An embedding API**: the URL and API key of an OpenAI-compatible service that offers
-   the `text-embedding-3-small` model. This is often the same service as the chat API.
+1. **A chat API key**, for answering your questions.
+2. **An embedding API key**, for searching the articles. It can be the same key.
+
+The service address and the models are already set up. To use another OpenAI-compatible
+service instead, click **Use a different service** on the setup screen and enter its
+address; it must offer the app's chat models (names such as `openai/…` or `google/…`)
+and `text-embedding-3-small`.
 
 You do **not** need an account or key for the articles or the market prices.
 
@@ -57,7 +59,7 @@ You do **not** need an account or key for the articles or the market prices.
 ## First start
 
 1. The setup screen opens. The data folder is already filled in; change it if you like.
-2. Enter your **chat API** and **embedding API** URLs and keys.
+2. Enter your **chat API key** and **embedding API key**.
 3. Click **Save and start**.
 
 That is all. There is nothing to download first: the app searches the article library
