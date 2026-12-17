@@ -17,9 +17,9 @@ On the release page, download `SignalForgeDiscover-Setup-<version>.exe` under **
 | | |
 | --- | --- |
 | System | Windows 10 or 11, 64-bit |
-| Disk space | About 300 MB for the app, plus room for the article library (a few hundred MB, growing over time) |
+| Disk space | About 300 MB |
 | Admin rights | Not needed (installs for your user only) |
-| Internet | Needed: the app downloads the article library and calls the AI services you set up |
+| Internet | Needed: articles are searched online, and the app calls the AI services you set up |
 
 ## What is SignalForge Discover?
 
@@ -37,52 +37,47 @@ and the keys are encrypted with Windows' own protection (DPAPI).
 
 ## Before you install: what you need
 
-At first start, the app asks for three things:
+At first start, the app asks for two things:
 
-1. **An S3 access key and secret key.** They give the app read access to the SignalForge
-   article library. **Ask the project owner for yours.**
-   Keep it to yourself; it is tied to you.
-2. **A chat API**: the address (URL) and API key of an OpenAI-compatible service. The
+1. **A chat API**: the address (URL) and API key of an OpenAI-compatible service. The
    chat models in the app use names such as `openai/…` or `google/…`, so the service
    must offer models under those names (an AI gateway, for example).
-3. **An embedding API**: the URL and API key of an OpenAI-compatible service that offers
+2. **An embedding API**: the URL and API key of an OpenAI-compatible service that offers
    the `text-embedding-3-small` model. This is often the same service as the chat API.
+
+You do **not** need an account or key for the articles or the market prices.
 
 ## Install
 
 1. Download the installer from the [latest release](https://github.com/PrinceRenin/SignalForge/releases/latest).
 2. Run it. Because the installer is not code-signed yet, Windows may show
    **"Windows protected your PC"**. Choose **More info → Run anyway**.
-3. Keep **Local Qdrant vector server** ticked (recommended). It makes searching much
-   faster. Without it, the app keeps the library in a plain folder instead.
-4. Finish the installer and start **SignalForge Discover** from the Start menu.
+3. Finish the installer and start **SignalForge Discover** from the Start menu.
 
 ## First start
 
 1. The setup screen opens. The data folder is already filled in; change it if you like.
-2. Enter your **S3 access key and secret key** and click **Test access**. It should say
-   the keys can read the article library.
-3. Enter your **chat API** and **embedding API** URLs and keys.
-4. Click **Save and start**.
+2. Enter your **chat API** and **embedding API** URLs and keys.
+3. Click **Save and start**.
 
-The first start then downloads the article library (about 200 MB). **This can take 5 to
-20 minutes.** Leave the app open; the article count stays at 0 until the first part has
-arrived, then it fills in. After that the app only downloads what is new, once a day or
-when you click **Refresh now**.
+That is all. There is nothing to download first: the app searches the article library
+online, new articles are added every day, and the price charts update by themselves.
 
 You can change any of these settings later on the **Settings** page.
 
 ## Updating
 
-Download the newer installer and run it. It upgrades the app in place; your chats,
-settings and article library are kept. Close the app first (the installer will ask).
+Download the newer installer and run it. It upgrades the app in place; your chats and
+settings are kept. Close the app first (the installer will ask).
+
+Coming from 1.1 or older: the app no longer keeps a copy of the articles on your computer,
+so you can delete `%LOCALAPPDATA%\SignalForgeDiscover\qdrant` to free the space.
 
 ## Where your data is
 
 | What | Where |
 | --- | --- |
 | Chats and settings (keys encrypted) | `%LOCALAPPDATA%\SignalForgeDiscover\Data`, or the folder you chose at setup |
-| Article library | `%LOCALAPPDATA%\SignalForgeDiscover\qdrant` |
 | Logs | `%LOCALAPPDATA%\SignalForgeDiscover\logs\desktop.log` |
 
 Uninstalling (Windows **Settings → Apps → SignalForge Discover → Uninstall**) removes
@@ -94,8 +89,7 @@ by hand to remove everything.
 | Problem | What to do |
 | --- | --- |
 | "Windows protected your PC" | The installer is not code-signed yet. Choose **More info → Run anyway**. |
-| The article count stays at 0 | The first download takes 5 to 20 minutes. Keep the app open. If it is still 0 after 30 minutes, check **Settings → Test access** and your internet connection. |
-| **Test access** fails | Check that you copied both keys completely, with no spaces. If they still fail, ask the project owner; the key may have been replaced. |
+| "The article library cannot be reached" | Check your internet connection. If it works and the message stays, update to the latest version or tell the project owner. |
 | Chat answers fail | Check the chat API URL, key and that the service offers the model shown in the chat. |
 | "SignalForge Discover is already running" | It is open already; look in the taskbar. |
 | The app opens in a web browser instead of its own window | Microsoft Edge WebView2 is missing. Install the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) and restart the app. |
@@ -138,5 +132,4 @@ See [Releases](https://github.com/PrinceRenin/SignalForge/releases) for download
 
 ## Licence
 
-See [LICENSE](LICENSE). The Windows installer includes
-[Qdrant](https://github.com/qdrant/qdrant), licensed under the Apache License 2.0.
+See [LICENSE](LICENSE).
