@@ -1,5 +1,9 @@
 # Changelog
 
+## Discover 1.2.1
+
+- Setup asks only for your two API keys; the service address is already filled in.
+
 ## Discover 1.2.0 (2026-12-17)
 
 - Nothing to download at first start: articles are searched in a shared online library.
