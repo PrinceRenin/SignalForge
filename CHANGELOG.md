@@ -1,5 +1,12 @@
 # Changelog
 
+## Discover 1.2.0 (2026-12-17)
+
+- Nothing to download at first start: articles are searched in a shared online library.
+- No S3 key needed. Setup asks only for your chat and embedding API keys.
+- Price charts read published daily data and show when they were last updated.
+- The Qdrant server is no longer bundled.
+
 ## SignalForge Discover for Windows
 
 ### 1.1.0 (2026-12-11)
