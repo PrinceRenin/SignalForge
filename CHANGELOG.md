@@ -1,5 +1,18 @@
 # Changelog
 
+## Discover 1.4.0 (2026-12-26)
+
+- New **Insights** page: a world map of the last 1, 7 or 30 days of news, coloured by
+  category. Hover a place for its topics and latest headlines, or click it for the articles.
+- Filter the map by category, impact and source.
+
+## Discover 1.3.0 (2026-12-25)
+
+- **Deep dive** in chat: a fuller answer that uses the article library and a web search.
+- Web search works without a key (10 searches a day). With your own Exa or Tavily key,
+  the limit is 50 a day.
+- GPT-5.6 Luna is the default chat model.
+
 ## Discover 1.2.1
 
 - Setup asks only for your two API keys; the service address is already filled in.

@@ -27,13 +27,19 @@ Discover is the desktop app for exploring the SignalForge article library:
 
 * **Chat** with the library: ask questions and get answers built from the articles, with
   the sources shown.
+* **Deep dive**: turn it on in chat for a fuller answer that also searches the web.
+* **News map**: see where the news happens, coloured by category, and open the articles for
+  any place.
 * **Find hidden patterns**: related stories, entities and themes across thousands of
   articles.
 * **Market prices**: gold and crypto price history next to the news.
 * **Watchlists** for the topics you follow.
 
-Everything you do stays on your computer: chats, settings and keys are stored locally,
-and the keys are encrypted with Windows' own protection (DPAPI).
+Chats, settings and keys are stored on your computer, and the keys are encrypted with
+Windows' own protection (DPAPI). The app does use online services: your questions go to the
+AI service you set up, a Deep dive also sends search terms to Exa or Tavily, and the map is
+loaded from [OpenFreeMap](https://openfreemap.org/), which sees your internet address and the
+areas you view.
 
 ## Before you install: what you need
 
