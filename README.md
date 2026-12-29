@@ -28,6 +28,8 @@ Discover is the desktop app for exploring the SignalForge article library:
 * **Chat** with the library: ask questions and get answers built from the articles, with
   the sources shown.
 * **Deep dive**: turn it on in chat for a fuller answer that also searches the web.
+* **Connected stories**: see what led to a story, which other news belongs to it, and the
+  news behind unusual gold and crypto days.
 * **News map**: see where the news happens, coloured by category, and open the articles for
   any place.
 * **Find hidden patterns**: related stories, entities and themes across thousands of
