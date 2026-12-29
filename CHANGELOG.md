@@ -1,5 +1,9 @@
 # Changelog
 
+## Discover 1.5.1 (2026-12-29)
+
+- Settings: the article library key comes with the app, so its box can stay empty.
+
 ## Discover 1.5.0 (2026-12-29)
 
 - Company announcements filed with the US SEC: mergers, results, bankruptcies and
