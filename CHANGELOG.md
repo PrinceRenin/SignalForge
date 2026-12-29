@@ -1,5 +1,15 @@
 # Changelog
 
+## Discover 1.6.0 (2026-12-29)
+
+- **Insights** opens with connected stories: how a story got here, hidden links to other
+  topics, and patterns across separate events. Every link says why, and whether it is
+  reported, likely or speculation.
+- Unusual gold and crypto days come with a price chart and the news of that day.
+- Stories that match your watchlists move up. This is worked out on your computer.
+- **Ask about this** fills in a deep dive question about the story.
+- The news map is the second view of the page.
+
 ## Discover 1.5.1 (2026-12-29)
 
 - Settings: the article library key comes with the app, so its box can stay empty.
