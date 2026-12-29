@@ -1,5 +1,11 @@
 # Changelog
 
+## Discover 1.7.0 (2026-12-29)
+
+- **Detective board**: see a connected story as a board, with earlier events on the left and
+  hidden links on the right. The lines show whether a link is reported, likely or speculation.
+- An event that belongs to other stories names them. Click one to open it.
+
 ## Discover 1.6.0 (2026-12-29)
 
 - **Insights** opens with connected stories: how a story got here, hidden links to other
