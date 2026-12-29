@@ -1,5 +1,13 @@
 # Changelog
 
+## Discover 1.5.0 (2026-12-29)
+
+- Company announcements filed with the US SEC: mergers, results, bankruptcies and
+  leadership changes.
+- Business, energy, pharma and economic headlines from around the world, powered by the
+  [NewsData.io API](https://newsdata.io).
+- The map and its source filter show the new sources by name.
+
 ## Discover 1.4.0 (2026-12-26)
 
 - New **Insights** page: a world map of the last 1, 7 or 30 days of news, coloured by
